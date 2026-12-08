@@ -25,10 +25,15 @@
       color: var(--dark);
       display: flex;
       flex-direction: column;
+      min-height: 100vh;
+    }
+    main {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
       align-items: center;
       justify-content: center;
-      min-height: 100vh;
-      padding: 32px 24px;
+      padding: 48px 24px;
       text-align: center;
     }
     .photo {
@@ -65,12 +70,37 @@
       transition: background 0.2s ease;
     }
     a.btn:hover { background: var(--copper-dark); }
+    footer {
+      padding: 32px 24px 28px;
+      text-align: center;
+      font-size: 12px;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--mute);
+      border-top: 1px solid rgba(42,42,42,0.08);
+    }
+    footer a {
+      color: var(--mute);
+      text-decoration: none;
+      margin: 0 12px;
+      display: inline-block;
+      padding: 6px 0;
+      transition: color 0.2s ease;
+    }
+    footer a:hover { color: var(--dark); }
   </style>
 </head>
 <body>
-  <img src="/images/hey-ich-bin-julia.jpg" alt="Julia Bergles" class="photo">
-  <h1>Julia Bergles</h1>
-  <p class="sub">Alles, was du suchst, findest du jetzt im Shop.</p>
-  <a href="https://www.smacado.de" class="btn">Zu smacado.de</a>
+  <main>
+    <img src="/images/hey-ich-bin-julia.jpg" alt="Julia Bergles" class="photo">
+    <h1>Julia Bergles</h1>
+    <p class="sub">Alles, was du suchst, findest du jetzt im Shop.</p>
+    <a href="https://www.smacado.de" class="btn">Zu smacado.de</a>
+  </main>
+  <footer>
+    <a href="/impressum.html">Impressum</a>
+    <a href="/datenschutz.html">Datenschutz</a>
+    <a href="/agb.html">AGB</a>
+  </footer>
 </body>
 </html>
